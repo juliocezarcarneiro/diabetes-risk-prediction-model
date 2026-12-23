@@ -2,11 +2,11 @@
 
 # Early Diabetes Risk Prediction Model
 
-**A Random Forest model trained on 253,680 CDC survey responses flags people at high diabetes risk with 91% accuracy, deployed as a live web app.**
+A Random Forest model trained on 253,680 CDC survey responses flags people at high diabetes risk with 91% accuracy, deployed as a live web app.
 
-![Python](https://img.shields.io/badge/Python-1F4E79?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1F4E79?style=flat-square&logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/XGBoost-1F4E79?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-1F4E79?style=flat-square&logo=tableau&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-1F4E79?style=flat-square)
+<sub>Python · scikit-learn · XGBoost · Tableau · Gradio</sub>
 
-**[Try the live demo](https://juliocarneiro-diabetes-risk-predictor.hf.space/)** · **[Tableau dashboard](https://public.tableau.com/app/profile/shahab.eshghifard/viz/Book1_17491728312230/ExploringDiabetesRiskFactors)** · **[Presentation (PDF)](Early%20Diabetes%20Risk%20Prediction%20Presentation.pdf)**
+[Try the live demo](https://juliocarneiro-diabetes-risk-predictor.hf.space/) · [Tableau dashboard](https://public.tableau.com/app/profile/shahab.eshghifard/viz/Book1_17491728312230/ExploringDiabetesRiskFactors) · [Presentation (PDF)](Early%20Diabetes%20Risk%20Prediction%20Presentation.pdf)
 
 ---
 
@@ -16,12 +16,12 @@ Diabetes is often diagnosed late, when prevention is harder and care is more exp
 
 ## Approach
 
-1. **Data:** CDC Behavioral Risk Factor Surveillance System (BRFSS) 2015, via Kaggle: 253,680 responses with BMI, activity, smoking, alcohol, blood pressure, cholesterol, age, sex and income.
-2. **Clean and merge** the three dataset versions (`Resources/`).
-3. **Explore** each risk factor against diabetes status (`Visualizations/`).
-4. **Model and compare:** Logistic Regression, Random Forest, XGBoost and a neural network, scored on accuracy, precision, recall and F1.
-5. **Tune** the best model (Random Forest).
-6. **Deploy** the final model as an interactive Gradio app that returns a Low or High risk level.
+1. Data: CDC Behavioral Risk Factor Surveillance System (BRFSS) 2015, via Kaggle: 253,680 responses with BMI, activity, smoking, alcohol, blood pressure, cholesterol, age, sex and income.
+2. Clean and merge the three dataset versions (`Resources/`).
+3. Explore each risk factor against diabetes status (`Visualizations/`).
+4. Model and compare: Logistic Regression, Random Forest, XGBoost and a neural network, scored on accuracy, precision, recall and F1.
+5. Tune the best model (Random Forest).
+6. Deploy the final model as an interactive Gradio app that returns a Low or High risk level.
 
 ## Key findings
 
@@ -32,7 +32,7 @@ Diabetes is often diagnosed late, when prevention is harder and care is more exp
 | No diabetes: precision / recall | 0.93 / 0.95 |
 | Diabetes: precision / recall | 0.82 / 0.76 |
 
-**Strongest predictors of risk:** BMI, age category, general health status, income level and high blood pressure.
+Strongest predictors of risk: BMI, age category, general health status, income level and high blood pressure.
 
 The model catches about 3 in 4 people with diabetes (recall 0.76). For a screening tool, that recall is the number to improve first, since a missed case costs more than a false alarm.
 
@@ -81,9 +81,9 @@ diabetes-risk-prediction-model/
 Anqa Javed, Humaira Enayetullah, Julio Carneiro, Shahab Eshghifard
 University of Toronto Data Analytics Bootcamp
 
-**Data:** [Diabetes Health Indicators Dataset (Kaggle)](https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset), from the CDC BRFSS 2015 survey.
+Data: [Diabetes Health Indicators Dataset (Kaggle)](https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset), from the CDC BRFSS 2015 survey.
 
 ## Contact
 
-**Julio Carneiro** · Data Analyst · Toronto, ON
+Julio Carneiro · Data Analyst · Toronto, ON
 [LinkedIn](https://www.linkedin.com/in/juliocezarcarneiro/) · [Portfolio](https://github.com/juliocezarcarneiro) · [Email](mailto:juliocezarcarneiro@outlook.com)
