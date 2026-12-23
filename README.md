@@ -1,5 +1,3 @@
-![Early Diabetes Risk Prediction Model](assets/banner.svg)
-
 # Early Diabetes Risk Prediction Model
 
 A Random Forest model trained on 253,680 CDC survey responses flags people at high diabetes risk with 91% accuracy, deployed as a live web app.
