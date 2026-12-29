@@ -1,0 +1,55 @@
+{
+  "people": {
+    "train": 137684,
+    "choose": 45895,
+    "test": 45895,
+    "with_diabetes": 0.153
+  },
+  "all_answers": {
+    "Logistic regression": {
+      "auc": 0.81,
+      "cut": 0.1557,
+      "recall": 0.755,
+      "precision": 0.32,
+      "flagged": 0.361,
+      "accuracy": 0.717,
+      "recall_at_half": 0.152,
+      "accuracy_at_half": 0.851
+    },
+    "Random forest": {
+      "auc": 0.816,
+      "cut": 0.1727,
+      "recall": 0.765,
+      "precision": 0.326,
+      "flagged": 0.359,
+      "accuracy": 0.722,
+      "recall_at_half": 0.104,
+      "accuracy_at_half": 0.853
+    },
+    "XGBoost": {
+      "auc": 0.819,
+      "cut": 0.1687,
+      "recall": 0.763,
+      "precision": 0.33,
+      "flagged": 0.354,
+      "accuracy": 0.727,
+      "recall_at_half": 0.16,
+      "accuracy_at_half": 0.855
+    }
+  },
+  "first_version_on_new_people": {
+    "auc": 0.785,
+    "accuracy_at_half": 0.845,
+    "recall_at_half": 0.169
+  },
+  "app": {
+    "auc": 0.803,
+    "cut": 0.1548,
+    "recall": 0.754,
+    "precision": 0.312,
+    "flagged": 0.37,
+    "accuracy": 0.708,
+    "recall_at_half": 0.131,
+    "accuracy_at_half": 0.85
+  }
+}
